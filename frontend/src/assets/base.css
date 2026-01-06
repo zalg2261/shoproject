@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap');
+
+:root {
+  --cream: #f3eed7;
+  --chamomile: #dfd6a4;
+  --petal: #e1b4a1;
+  --rosewood: #a15d66;
+  --moss: #808249;
+  --espresso: #321f12;
+  --cloud: #fbf8f1;
+
+  --text-main: #3f2f28;
+  --text-muted: rgba(50, 31, 18, 0.7);
+  --border-soft: rgba(161, 93, 102, 0.25);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: inherit;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--text-main);
+  background: var(--cloud);
+  line-height: 1.6;
+  font-family: 'Nunito Sans', 'Segoe UI', sans-serif;
+  font-size: 16px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', 'Times New Roman', serif;
+  color: var(--espresso);
+}

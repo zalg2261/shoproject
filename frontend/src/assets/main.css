@@ -1,0 +1,25 @@
+@import './base.css';
+
+body {
+  background-image: radial-gradient(circle at top, rgba(223, 214, 164, 0.4), transparent 55%),
+    radial-gradient(circle at 20% 40%, rgba(225, 180, 161, 0.35), transparent 60%),
+    radial-gradient(circle at right, rgba(161, 93, 102, 0.25), transparent 50%);
+  background-repeat: no-repeat;
+}
+
+#app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.75rem 4rem;
+  font-weight: 400;
+}
+
+a {
+  color: var(--rosewood);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  color: var(--espresso);
+}
